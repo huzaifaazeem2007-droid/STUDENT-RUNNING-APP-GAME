@@ -1,0 +1,8 @@
+{
+  "name": "HITEC Circle Chase",
+  "description": "A 3D cartoon chasing game around HITEC University where Adeel sprints across a hilly circular track while Sir Taj and Sir Haseeb chase him down.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
